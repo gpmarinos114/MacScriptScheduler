@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager
+.build/
+.swiftpm/
+*.resolved
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+
+# Build artifacts
+MacScheduler.app/
+MacScheduler.dmg
+*.o
+*.d
+
+# Generated assets
+AppIcon.icns
+*.iconset/
+icon.png
+
+# Editor
+.vscode/
+*.swp
+*.swo
